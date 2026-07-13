@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Code Documentation Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div class="container">
+
+<h1>AI Code Documentation Generator</h1>
+
+<p>
+Upload or paste your source code and generate Markdown documentation using Groq AI.
+</p>
+
+
+<input 
+type="file" 
+id="fileInput"
+accept=".py,.java,.js,.cpp,.c,.html,.css">
+
+
+<textarea 
+id="codeInput"
+placeholder="Paste your source code here...">
+</textarea>
+
+
+<button onclick="generateDocs()">
+Generate Documentation
+</button>
+
+
+<h2>Generated Documentation</h2>
+
+<pre id="output">
+</pre>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
